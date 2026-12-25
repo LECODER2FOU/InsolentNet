@@ -1,4 +1,4 @@
-# tensor-micrograd
+# tensor-insolentnet
 
 A tiny neural network library written from scratch with NumPy. It has its own automatic differentiation, and it trains a network to **97.7% test accuracy on MNIST** in 5 epochs.
 
